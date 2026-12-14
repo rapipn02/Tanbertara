@@ -1,0 +1,30 @@
+{
+  "name": "frontend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "db:seed": "node prisma/seed.js && node prisma/seed-profile.js && node prisma/seed-perangkat.js && node prisma/seed-data-wilayah.js && node prisma/seed-agenda.js && node prisma/seed-transparansi-dana.js"
+  },
+  "prisma": {
+    "seed": "node prisma/seed.js && node prisma/seed-profile.js && node prisma/seed-perangkat.js && node prisma/seed-data-wilayah.js && node prisma/seed-agenda.js && node prisma/seed-transparansi-dana.js"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.22.0",
+    "bcryptjs": "^3.0.3",
+    "framer-motion": "^12.42.2",
+    "jose": "^6.2.3",
+    "next": "16.2.10",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "recharts": "^3.9.2"
+  },
+  "devDependencies": {
+    "eslint": "^9",
+    "eslint-config-next": "16.2.10",
+    "prisma": "^5.22.0"
+  }
+}

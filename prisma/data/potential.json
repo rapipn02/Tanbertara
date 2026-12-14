@@ -1,0 +1,30 @@
+[
+  {
+    "id": "potensi-budaya",
+    "kategori": "Budaya",
+    "judul": "Kesenian Tradisional Minangkabau",
+    "deskripsi": "Pelestarian kesenian tari, musik talempong, dan silat tradisional Minangkabau yang aktif dipelajari oleh generasi muda.",
+    "gambar": "/images/budaya1.jpg"
+  },
+  {
+    "id": "potensi-tenun",
+    "kategori": "Budaya",
+    "judul": "Kerajinan Tenun Tradisional",
+    "deskripsi": "Kain tenun lokal yang dibuat dengan keahlian turun-temurun, mencerminkan identitas kebudayaan Pasaman.",
+    "gambar": "/images/budaya2.jpg"
+  },
+  {
+    "id": "potensi-pertanian",
+    "kategori": "Pertanian",
+    "judul": "Persawahan dan Agrowisata",
+    "deskripsi": "Lahan persawahan hijau subur membentang di bawah kaki gunung, menghasilkan padi berkualitas tinggi serta potensi agrowisata alam.",
+    "gambar": "/images/pemandangan.jpg"
+  },
+  {
+    "id": "potensi-talempong",
+    "kategori": "Budaya",
+    "judul": "Seni Musik Talempong",
+    "deskripsi": "Kesenian perkusi tradisional logam kuningan yang mengiringi setiap upacara adat dan penyambutan di Nagari.",
+    "gambar": "/images/budaya3.jpg"
+  }
+]

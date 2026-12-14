@@ -1,0 +1,74 @@
+[
+  {
+    "id": "rendang-baringin",
+    "nama": "Rendang Daging Baringin",
+    "kategori": "Kuliner",
+    "pemilik": "Ibu Hajah Rosma",
+    "kontak": "0812-3456-7890",
+    "harga": "Rp 150.000 / kg",
+    "gambar": "/images/makan1.jpg",
+    "deskripsi": "Rendang sapi tradisional Minangkabau asli yang dimasak lambat di atas tungku kayu selama 8 jam dengan bumbu rempah pilihan khas Tanjuang Baringin. Menghasilkan cita rasa gurih, hitam pekat, dan daging yang sangat empuk.",
+    "unggulan": true,
+    "qris": true
+  },
+  {
+    "id": "sate-padang-minang",
+    "nama": "Sate Padang Sinar Minang",
+    "kategori": "Kuliner",
+    "pemilik": "Pak Buyung",
+    "kontak": "0813-9876-5432",
+    "harga": "Rp 25.000 / porsi",
+    "gambar": "/images/makan2.jpg",
+    "deskripsi": "Sate Padang dengan kuah kental kuning keemasan yang pedas gurih kaya rempah, disajikan bersama potongan ketupat hangat dan daging sapi bakar yang empuk.",
+    "unggulan": false,
+    "qris": true
+  },
+  {
+    "id": "kerajinan-anyaman-bambu",
+    "nama": "Kerajinan Anyaman Bambu Lestari",
+    "kategori": "Kerajinan",
+    "pemilik": "Pak Rahmat",
+    "kontak": "0852-1122-3344",
+    "harga": "Mulai Rp 15.000",
+    "gambar": "/images/makan3.jpg",
+    "deskripsi": "Berbagai produk perlengkapan rumah tangga seperti wadah nasi, tampah, dan keranjang belanja yang dianyam secara manual menggunakan bambu tali berkualitas tinggi.",
+    "unggulan": false,
+    "qris": true
+  },
+  {
+    "id": "kopi-bubuk-baringin",
+    "nama": "Kopi Robusta Asli Baringin",
+    "kategori": "Minuman",
+    "pemilik": "Pak Tono",
+    "kontak": "0811-2233-4455",
+    "harga": "Rp 35.000 / bungkus",
+    "gambar": "/images/makan1.jpg",
+    "deskripsi": "Kopi bubuk robusta hasil panen petani lokal yang disangrai dengan kayu bakar, menghasilkan aroma khas dan cita rasa kopi tradisional yang kuat.",
+    "unggulan": true,
+    "qris": false
+  },
+  {
+    "id": "keripik-sanjai-balado",
+    "nama": "Keripik Sanjai Balado Ummi",
+    "kategori": "Camilan",
+    "pemilik": "Ibu Sari",
+    "kontak": "0822-3344-5566",
+    "harga": "Rp 20.000 / bungkus",
+    "gambar": "/images/makan2.jpg",
+    "deskripsi": "Keripik singkong renyah dengan baluran bumbu balado pedas manis yang melimpah. Sangat cocok dijadikan oleh-oleh khas Pasaman.",
+    "unggulan": false,
+    "qris": true
+  },
+  {
+    "id": "madu-hutan-pasaman",
+    "nama": "Madu Hutan Asli Pasaman",
+    "kategori": "Kesehatan",
+    "pemilik": "Pak Heri",
+    "kontak": "0853-4455-6677",
+    "harga": "Rp 80.000 / botol",
+    "gambar": "/images/makan3.jpg",
+    "deskripsi": "Madu murni yang dipanen langsung dari lebah liar di hutan perbukitan Pasaman. Diperas tanpa campuran untuk menjaga khasiat dan nutrisi alami.",
+    "unggulan": true,
+    "qris": true
+  }
+]

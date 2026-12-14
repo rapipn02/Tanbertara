@@ -1,0 +1,151 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id       Int    @id @default(autoincrement())
+  username String @unique
+  password String
+  role     String @default("ADMIN")
+}
+
+model News {
+  id        String @id // e.g., "sanggar-tari-tampil-meriah"
+  judul     String
+  ringkasan String @db.Text
+  tanggal   String
+  gambar    String
+  penulis   String
+  konten    Json   // JSON array of strings
+}
+
+model Potential {
+  id        String @id
+  kategori  String
+  judul     String
+  deskripsi String @db.Text
+  gambar    String
+}
+
+model Umkm {
+  id        String  @id
+  nama      String
+  kategori  String
+  pemilik   String
+  kontak    String
+  harga     String
+  gambar    String
+  deskripsi String  @db.Text
+  unggulan  Boolean @default(false)
+  qris      Boolean @default(false)
+}
+
+model Gallery {
+  id          Int      @id @default(autoincrement())
+  url         String
+  caption     String?
+  jorong      String?
+  description String?  @db.Text
+  createdAt   DateTime @default(now())
+}
+
+model Agenda {
+  id        Int      @id @default(autoincrement())
+  judul     String
+  kategori  String   @default("Kegiatan")
+  tanggal   DateTime
+  waktu     String?
+  lokasi    String
+  deskripsi String   @db.Text
+  gambar    String?
+}
+
+model Dokumen {
+  id       Int      @id @default(autoincrement())
+  nama     String
+  kategori String
+  fileUrl  String
+  format   String
+  ukuran   String
+  tanggal  DateTime @default(now())
+}
+
+model ContactMessage {
+  id        Int      @id @default(autoincrement())
+  nama      String
+  email     String
+  subjek    String?
+  pesan     String   @db.Text
+  isRead    Boolean  @default(false)
+  createdAt DateTime @default(now())
+}
+
+model Profile {
+  id               Int    @id @default(1)
+  sejarahJudul     String
+  sejarahSubJudul  String @db.Text
+  sejarahParagraf1 String @db.Text
+  sejarahParagraf2 String @db.Text
+  sejarahKutipan   String
+  visi             String @db.Text
+  misi             Json
+}
+
+model PerangkatNagari {
+  id       String  @id
+  nama     String
+  jabatan  String
+  level    Int
+  foto     String?
+  sambutan String? @db.Text
+  urutan   Int     @default(0)
+  parentId String?
+}
+
+model VillageStats {
+  id                Int    @id @default(1)
+  totalPenduduk     Int
+  totalKK           Int
+  pendudukLaki      Int
+  pendudukPerempuan Int
+  luasWilayah       String
+  batasUtara        String
+  batasSelatan      String
+  batasBarat        String
+  batasTimur        String
+}
+
+model StatBreakdown {
+  id       Int    @id @default(autoincrement())
+  kelompok String
+  nama     String
+  jumlah   Int
+  urutan   Int    @default(0)
+}
+
+model DanaTransparansi {
+  id         Int      @id @default(autoincrement())
+  tahun      Int
+  kategori   String
+  anggaran   Float
+  realisasi  Float    @default(0)
+  keterangan String?
+  urutan     Int      @default(0)
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+}
+
+model Jorong {
+  id        String @id
+  nama      String
+  deskripsi String @db.Text
+  luasan    String
+  luasArea  Float
+  status    String
+  urutan    Int    @default(0)
+}
